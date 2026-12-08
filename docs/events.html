@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Events | Lambda Omega Alpha</title>
+<meta name="description" content="Upcoming Lambda Omega Alpha events and the public chapter calendar.">
+<link rel="icon" href="assets/favicon-32.png">
+<script>try{var t=localStorage.getItem('loa-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.dataset.theme=t}catch(e){document.documentElement.dataset.theme='light'}document.documentElement.classList.add('js')</script>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="events" class="">
+<a class="skip" href="#main">Skip to content</a>
+<div id="site-header"></div>
+
+<main id="main">
+<section class="pagehead"><div class="wrap"><p class="eyebrow">Calendar</p><h1 data-reveal="slide">Events</h1><p class="lead">What is coming up in the chapter and around campus. Updated every day. Last update: <span id="updated">...</span>.</p></div></section>
+<section class="section" style="padding-top:28px"><div class="wrap">
+ <div class="chips" id="chips" role="group" aria-label="Filter events"></div>
+ <div class="events" id="events"></div>
+ <p style="margin-top:20px"><button class="btn btn-line" id="more" type="button" hidden>Show more</button></p>
+</div></section>
+<section class="section" style="padding-top:0"><div class="wrap">
+ <h2 data-reveal="slide">The full calendar</h2>
+ <div class="chips"><button class="chip" data-mode="AGENDA" aria-pressed="true" type="button">List view</button><button class="chip" data-mode="MONTH" aria-pressed="false" type="button">Month view</button></div>
+ <div class="cal-frame" data-reveal><iframe id="calframe" title="LOA public calendar" src="https://calendar.google.com/calendar/embed?src=loa%40utcatholic.org&amp;ctz=America%2FChicago&amp;mode=AGENDA" loading="lazy"></iframe></div>
+ <div class="btn-row">
+  <a class="btn btn-gold" href="https://calendar.google.com/calendar/u/0?cid=bG9hQHV0Y2F0aG9saWMub3Jn" target="_blank" rel="noopener">Add this calendar to yours <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  <a class="btn btn-line" href="https://calendar.google.com/calendar/ical/loa%40utcatholic.org/public/basic.ics">Download the ICS file</a>
+ </div>
+</div></section>
+</main>
+<div id="site-footer"></div>
+<script src="js/site.js"></script>
+<script src="js/pages.js"></script>
+</body>
+</html>

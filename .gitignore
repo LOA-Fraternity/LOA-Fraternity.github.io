@@ -1,0 +1,6 @@
+photos_raw/
+photos_raw_dates.txt
+photo_review.csv
+photo_review_summary.md
+private_hold/
+.DS_Store

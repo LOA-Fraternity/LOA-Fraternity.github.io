@@ -1,0 +1,50 @@
+{
+  "name": "Lambda Omega Alpha",
+  "short": "LOA",
+  "tagline": "A Catholic fraternity at the University of Texas at Austin",
+  "email": "loa@utcatholic.org",
+  "base": "University Catholic Center",
+  "founded": 1990,
+  "nav": [
+    {
+      "label": "Home",
+      "href": "index.html"
+    },
+    {
+      "label": "Events",
+      "href": "events.html"
+    },
+    {
+      "label": "Photos",
+      "href": "photos.html"
+    },
+    {
+      "label": "Directory",
+      "href": "directory.html"
+    },
+    {
+      "label": "Give",
+      "href": "give.html"
+    }
+  ],
+  "stats": {
+    "founded": 1990,
+    "chapters": 2,
+    "actives": 31,
+    "alumni": 370
+  },
+  "social": {
+    "instagram": "https://www.instagram.com/loaalphas/",
+    "facebook": "",
+    "x": "",
+    "linkedin": "",
+    "youtube": ""
+  },
+  "give": {
+    "zelle": "",
+    "venmo": "",
+    "cashapp": "",
+    "note": "Online giving is coming soon. Write to us and we will tell you how to give today."
+  },
+  "footer": "Lambda Omega Alpha Catholic Fraternity at The University of Texas at Austin. This is not an official website of The University of Texas at Austin and does not represent the views of the University or its officers."
+}
