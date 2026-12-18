@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T04:52-06:00",
+ "generated": "2026-12-18T04:51-06:00",
  "timezone": "America/Chicago",
  "events": [
   {
@@ -138,6 +138,24 @@
    "description": "Second week of classes. Monday January 18 is MLK Day (no classes). Spring classes begin Monday, January 11, 2027 (UT Registrar). Rush covers the first three weeks of school, January 11 to 31."
   },
   {
+   "title": "RUSH WEEK KICKOFF: OPTIONAL EVENING MIXER (7:00PM)",
+   "start": "2027-01-18T19:00-06:00",
+   "end": "2027-01-18T20:00-06:00",
+   "allday": false,
+   "category": "Chapter",
+   "location": "",
+   "description": "MLK Day, no UT classes."
+  },
+  {
+   "title": "RUSH EVENT #1: BROTHERHOOD NIGHT (7:00PM-9:00PM)",
+   "start": "2027-01-19T19:00-06:00",
+   "end": "2027-01-19T21:00-06:00",
+   "allday": false,
+   "category": "Chapter",
+   "location": "",
+   "description": ""
+  },
+  {
    "title": "CHAPTER MEETING (7:30PM-8:30PM)",
    "start": "2027-01-19T19:30-06:00",
    "end": "2027-01-19T20:30-06:00",
@@ -174,6 +192,33 @@
    "description": ""
   },
   {
+   "title": "RUSH EVENT #2 (7:00PM)",
+   "start": "2027-01-20T19:00-06:00",
+   "end": "2027-01-20T20:00-06:00",
+   "allday": false,
+   "category": "Chapter",
+   "location": "",
+   "description": ""
+  },
+  {
+   "title": "RUSH EVENT #3: SPEAKER / FAITH NIGHT (7:00PM-9:00PM)",
+   "start": "2027-01-21T19:00-06:00",
+   "end": "2027-01-21T21:00-06:00",
+   "allday": false,
+   "category": "Chapter",
+   "location": "",
+   "description": "UCC Confession and Adoration 8:00 PM."
+  },
+  {
+   "title": "RUSH EVENT #4 & EXEC BID DELIBERATIONS (7:00PM-10:00PM)",
+   "start": "2027-01-22T19:00-06:00",
+   "end": "2027-01-22T22:00-06:00",
+   "allday": false,
+   "category": "Chapter",
+   "location": "",
+   "description": "End of Rush Week."
+  },
+  {
    "title": "TEXAS MEN'S BASKETBALL VS ARKANSAS (5:00PM) (HOME)",
    "start": "2027-01-23T17:00-06:00",
    "end": "2027-01-23T19:00-06:00",
@@ -181,6 +226,15 @@
    "category": "Sports",
    "location": "Moody Center, Austin, Texas",
    "description": "TV: ESPN or ESPN2 or ESPNU Source: texaslonghorns.com schedule, checked Dec 8, 2026. Times are Central; the end time is a placeholder."
+  },
+  {
+   "title": "BIDS EXTENDED TO PLEDGES",
+   "start": "2027-01-25",
+   "end": "2027-01-25",
+   "allday": true,
+   "category": "Chapter",
+   "location": "",
+   "description": "Bidding window opens."
   },
   {
    "title": "RUSH WEEK 3",
@@ -201,11 +255,29 @@
    "description": ""
   },
   {
+   "title": "BID NIGHT & FIRST PLEDGE MEETING (8:30PM-9:30PM)",
+   "start": "2027-01-26T20:30-06:00",
+   "end": "2027-01-26T21:30-06:00",
+   "allday": false,
+   "category": "Chapter",
+   "location": "",
+   "description": "Union on 24th / UCC. Official pledgeship begins. Follows the 7:30 PM chapter meeting."
+  },
+  {
    "title": "PLEDGE MEETING (8:30PM-9:30PM)",
    "start": "2027-01-26T20:30-06:00",
    "end": "2027-01-26T21:30-06:00",
    "allday": false,
    "category": "Chapter",
+   "location": "",
+   "description": ""
+  },
+  {
+   "title": "UT 12TH CLASS DAY (DROP & TUITION DEADLINE 11:59PM)",
+   "start": "2027-01-27",
+   "end": "2027-01-27",
+   "allday": true,
+   "category": "Campus",
    "location": "",
    "description": ""
   },
@@ -226,6 +298,15 @@
    "category": "Sports",
    "location": "Columbia, South Carolina",
    "description": "TV: SEC Network Source: texaslonghorns.com schedule, checked Dec 8, 2026. Times are Central; the end time is a placeholder."
+  },
+  {
+   "title": "UCC VOLVER A CASA RETREAT - DATE NOT CONFIRMED",
+   "start": "2027-01-30",
+   "end": "2027-01-31",
+   "allday": true,
+   "category": "Chapter",
+   "location": "",
+   "description": ""
   },
   {
    "title": "TEXAS MEN'S BASKETBALL VS KENTUCKY (11:00AM) (HOME)",
@@ -264,6 +345,15 @@
    "description": ""
   },
   {
+   "title": "EARLY WAMPUS PROFIT SHARE (ALL DAY, PUSH 5:30PM-7:30PM)",
+   "start": "2027-02-04T17:30-06:00",
+   "end": "2027-02-04T19:30-06:00",
+   "allday": false,
+   "category": "Chapter",
+   "location": "",
+   "description": "West Campus restaurant, to be decided. Runs all day, main push 5:30 PM to 7:30 PM."
+  },
+  {
    "title": "TEXAS MEN'S BASKETBALL AT FLORIDA (11:00AM) (AWAY)",
    "start": "2027-02-06T11:00-06:00",
    "end": "2027-02-06T13:00-06:00",
@@ -271,6 +361,15 @@
    "category": "Sports",
    "location": "Gainesville, Florida",
    "description": "TV: ESPN Source: texaslonghorns.com schedule, checked Dec 8, 2026. Times are Central; the end time is a placeholder."
+  },
+  {
+   "title": "MARDI GRAS / FAT TUESDAY",
+   "start": "2027-02-09",
+   "end": "2027-02-09",
+   "allday": true,
+   "category": "Chapter",
+   "location": "",
+   "description": ""
   },
   {
    "title": "TEXAS MEN'S BASKETBALL VS ALABAMA (6:00PM) (HOME)",
@@ -336,6 +435,15 @@
    "description": "Super Bowl LXI is Sunday, February 14, 2027 at SoFi Stadium, Inglewood, California. Source: NFL.com, checked Dec 8, 2026."
   },
   {
+   "title": "UCC SILENT RETREAT",
+   "start": "2027-02-13",
+   "end": "2027-02-14",
+   "allday": true,
+   "category": "Faith",
+   "location": "",
+   "description": ""
+  },
+  {
    "title": "TEXAS MEN'S BASKETBALL AT VANDERBILT (1:00PM) (AWAY)",
    "start": "2027-02-13T13:00-06:00",
    "end": "2027-02-13T15:00-06:00",
@@ -343,6 +451,33 @@
    "category": "Sports",
    "location": "Nashville, Tennessee",
    "description": "TV: ESPN or ESPN2 Source: texaslonghorns.com schedule, checked Dec 8, 2026. Times are Central; the end time is a placeholder."
+  },
+  {
+   "title": "AUSTIN MARATHON",
+   "start": "2027-02-14",
+   "end": "2027-02-14",
+   "allday": true,
+   "category": "Chapter",
+   "location": "",
+   "description": ""
+  },
+  {
+   "title": "MIDTERMS WAVE 1 (TYPICAL WINDOW)",
+   "start": "2027-02-15",
+   "end": "2027-02-26",
+   "allday": true,
+   "category": "Chapter",
+   "location": "",
+   "description": ""
+  },
+  {
+   "title": "ALL DUES DUE (7:30PM, AT CHAPTER MEETING)",
+   "start": "2027-02-16T19:30-06:00",
+   "end": "2027-02-16T20:30-06:00",
+   "allday": false,
+   "category": "Chapter",
+   "location": "",
+   "description": "Primary dues cutoff."
   },
   {
    "title": "CHAPTER MEETING (7:30PM-8:30PM)",
@@ -516,6 +651,15 @@
    "description": "Game time has not been announced. Shown as an all-day event until it is. Source: texaslonghorns.com schedule, checked Dec 8, 2026. Times are Central; the end time is a placeholder."
   },
   {
+   "title": "RETREAT HOUSE BOOKING CUTOFF & FINAL CUTOFF FOR 2-PART PAYMENT PLAN",
+   "start": "2027-03-01",
+   "end": "2027-03-02",
+   "allday": true,
+   "category": "Chapter",
+   "location": "",
+   "description": "Exec secures the retreat house contract and deposit."
+  },
+  {
    "title": "TEXAS BASEBALL VS TEXAS SOUTHERN (TIME TBA) (HOME)",
    "start": "2027-03-02",
    "end": "2027-03-02",
@@ -570,6 +714,15 @@
    "description": "Catholics abstain from meat on the Fridays of Lent. Lent runs from Ash Wednesday (Feb 10) to Holy Thursday (Mar 25); Good Friday (Mar 26) has its own entry. Date calculated from the date of Easter 2027 (March 28)."
   },
   {
+   "title": "NASCAR AT COTA & LONGHORN AWAKENING 81 - DATE NOT CONFIRMED",
+   "start": "2027-03-05",
+   "end": "2027-03-07",
+   "allday": true,
+   "category": "Chapter",
+   "location": "",
+   "description": ""
+  },
+  {
    "title": "TEXAS BASEBALL VS LOYOLA MARYMOUNT (TIME TBA) (HOME)",
    "start": "2027-03-05",
    "end": "2027-03-05",
@@ -604,6 +757,15 @@
    "category": "Sports",
    "location": "UFCU Disch-Falk Field, Austin, Texas",
    "description": "Game time has not been announced. Shown as an all-day event until it is. Source: texaslonghorns.com schedule, checked Dec 8, 2026. Times are Central; the end time is a placeholder."
+  },
+  {
+   "title": "MIDTERMS WAVE 2 (TYPICAL WINDOW)",
+   "start": "2027-03-08",
+   "end": "2027-03-12",
+   "allday": true,
+   "category": "Chapter",
+   "location": "",
+   "description": ""
   },
   {
    "title": "TEXAS BASEBALL VS TEXAS A&M-CORPUS CHRISTI (TIME TBA) (HOME)",
@@ -660,6 +822,15 @@
    "description": "Catholics abstain from meat on the Fridays of Lent. Lent runs from Ash Wednesday (Feb 10) to Holy Thursday (Mar 25); Good Friday (Mar 26) has its own entry. Date calculated from the date of Easter 2027 (March 28)."
   },
   {
+   "title": "RODEO AUSTIN",
+   "start": "2027-03-12",
+   "end": "2027-03-27",
+   "allday": true,
+   "category": "Chapter",
+   "location": "",
+   "description": ""
+  },
+  {
    "title": "TEXAS BASEBALL VS MURRAY STATE (TIME TBA) (HOME)",
    "start": "2027-03-12",
    "end": "2027-03-12",
@@ -685,6 +856,15 @@
    "category": "Sports",
    "location": "UFCU Disch-Falk Field, Austin, Texas",
    "description": "Game time has not been announced. Shown as an all-day event until it is. Source: texaslonghorns.com schedule, checked Dec 8, 2026. Times are Central; the end time is a placeholder."
+  },
+  {
+   "title": "SXSW 2027",
+   "start": "2027-03-15",
+   "end": "2027-03-21",
+   "allday": true,
+   "category": "Chapter",
+   "location": "",
+   "description": ""
   },
   {
    "title": "UT SPRING BREAK (NO CLASSES)",
@@ -885,6 +1065,15 @@
    "description": "Sweet 16 March 26-27, Elite Eight March 28-29. Source: NCAA.com 2027 tournament schedule, checked Dec 8, 2026."
   },
   {
+   "title": "HOLY SATURDAY (EASTER VIGIL)",
+   "start": "2027-03-27",
+   "end": "2027-03-27",
+   "allday": true,
+   "category": "Faith",
+   "location": "",
+   "description": ""
+  },
+  {
    "title": "TEXAS BASEBALL VS SOUTH CAROLINA (TIME TBA) (HOME)",
    "start": "2027-03-27",
    "end": "2027-03-27",
@@ -901,6 +1090,15 @@
    "category": "Faith",
    "location": "",
    "description": "Easter Sunday, March 28, 2027."
+  },
+  {
+   "title": "WOBL WEEK 1: BROTHERHOOD SPORTS TOURNAMENT (5:00PM-7:30PM)",
+   "start": "2027-03-29T17:00-05:00",
+   "end": "2027-03-29T19:30-05:00",
+   "allday": false,
+   "category": "Chapter",
+   "location": "",
+   "description": "Zilker / Clark Field. Actives and pledges, flag football and tacos."
   },
   {
    "title": "TEXAS BASEBALL VS UTRGV (TIME TBA) (HOME)",
@@ -921,6 +1119,15 @@
    "description": ""
   },
   {
+   "title": "WOBL WEEK 1: BIG/LITTLE REVEAL & CHAPTER AND PLEDGE MEETING (7:30PM-10:30PM)",
+   "start": "2027-03-30T19:30-05:00",
+   "end": "2027-03-30T22:30-05:00",
+   "allday": false,
+   "category": "Chapter",
+   "location": "",
+   "description": "Union on 24th / UCC. Reveal and late-night food."
+  },
+  {
    "title": "PLEDGE MEETING (8:30PM-9:30PM)",
    "start": "2027-03-30T20:30-05:00",
    "end": "2027-03-30T21:30-05:00",
@@ -928,6 +1135,15 @@
    "category": "Chapter",
    "location": "",
    "description": ""
+  },
+  {
+   "title": "TEXAS RELAYS",
+   "start": "2027-03-31",
+   "end": "2027-04-03",
+   "allday": true,
+   "category": "Sports",
+   "location": "",
+   "description": "Heavy campus traffic, peak Friday and Saturday."
   },
   {
    "title": "CARBOS FOR CHRIST (10:30AM-2:30PM)",
@@ -939,6 +1155,15 @@
    "description": ""
   },
   {
+   "title": "WOBL WEEK 1: BROTHERHOOD COOKOUT AND GAMES (6:30PM)",
+   "start": "2027-03-31T18:30-05:00",
+   "end": "2027-03-31T20:30-05:00",
+   "allday": false,
+   "category": "Chapter",
+   "location": "",
+   "description": "Carbos for Christ at midday as usual."
+  },
+  {
    "title": "TEXAS BASEBALL AT ALABAMA (TIME TBA) (AWAY)",
    "start": "2027-04-01",
    "end": "2027-04-01",
@@ -946,6 +1171,15 @@
    "category": "Sports",
    "location": "Sewell-Thomas Stadium, Tuscaloosa, Ala.",
    "description": "Game time has not been announced. Shown as an all-day event until it is. Source: texaslonghorns.com schedule, checked Dec 8, 2026. Times are Central; the end time is a placeholder."
+  },
+  {
+   "title": "WOBL WEEK 1: BROTHERS' DINNER & UCC ADORATION NIGHT (6:00PM-9:00PM)",
+   "start": "2027-04-01T18:00-05:00",
+   "end": "2027-04-01T21:00-05:00",
+   "allday": false,
+   "category": "Chapter",
+   "location": "",
+   "description": "Dinner on Guadalupe, then UCC Adoration at 8:00 PM."
   },
   {
    "title": "ROUND UP WEEKEND (WEST FEST) - DATE NOT CONFIRMED (THIS WEEKEND OR THE ONE BEFORE)",
@@ -964,6 +1198,15 @@
    "category": "Sports",
    "location": "Sewell-Thomas Stadium, Tuscaloosa, Ala.",
    "description": "Game time has not been announced. Shown as an all-day event until it is. Source: texaslonghorns.com schedule, checked Dec 8, 2026. Times are Central; the end time is a placeholder."
+  },
+  {
+   "title": "WOBL REST WEEKEND",
+   "start": "2027-04-02",
+   "end": "2027-04-04",
+   "allday": true,
+   "category": "Chapter",
+   "location": "",
+   "description": "Rest and catch up before WOBL Week 2."
   },
   {
    "title": "WOMEN'S MARCH MADNESS (FINAL FOUR)",
@@ -1020,6 +1263,24 @@
    "description": "Ford Field, Detroit. Source: NCAA.com 2027 tournament schedule, checked Dec 8, 2026."
   },
   {
+   "title": "UT SUMMER/FALL 2027 REGISTRATION",
+   "start": "2027-04-05",
+   "end": "2027-04-16",
+   "allday": true,
+   "category": "Campus",
+   "location": "",
+   "description": ""
+  },
+  {
+   "title": "WOBL WEEK 2: CICI'S EATING CHALLENGE (6:00PM-8:00PM)",
+   "start": "2027-04-05T18:00-05:00",
+   "end": "2027-04-05T20:00-05:00",
+   "allday": false,
+   "category": "Chapter",
+   "location": "",
+   "description": "CiCi's Pizza Buffet."
+  },
+  {
    "title": "TEXAS BASEBALL VS UT ARLINGTON (TIME TBA) (HOME)",
    "start": "2027-04-06",
    "end": "2027-04-06",
@@ -1027,6 +1288,15 @@
    "category": "Sports",
    "location": "UFCU Disch-Falk Field, Austin, Texas",
    "description": "Game time has not been announced. Shown as an all-day event until it is. Source: texaslonghorns.com schedule, checked Dec 8, 2026. Times are Central; the end time is a placeholder."
+  },
+  {
+   "title": "WOBL WEEK 2: BARTON DAY (AFTERNOON, TIME TBA)",
+   "start": "2027-04-06T13:00-05:00",
+   "end": "2027-04-06T17:00-05:00",
+   "allday": false,
+   "category": "Chapter",
+   "location": "",
+   "description": "Barton Springs Pool in the afternoon, exact time to be set. Chapter 7:30 PM and final pledge meeting 8:30 PM."
   },
   {
    "title": "CHAPTER MEETING (7:30PM-8:30PM)",
@@ -1056,6 +1326,24 @@
    "description": ""
   },
   {
+   "title": "WOBL WEEK 2: OVERNIGHT ADORATION SLEEPOVER (OVERNIGHT, TIME TBA)",
+   "start": "2027-04-07T21:00-05:00",
+   "end": "2027-04-08T07:00-05:00",
+   "allday": false,
+   "category": "Chapter",
+   "location": "",
+   "description": "Carbos for Christ at midday, then overnight Adoration at the UCC. Exact start time to be set."
+  },
+  {
+   "title": "WOBL WEEK 2: FLEX DAY (REST, STUDY, RETREAT PACKING)",
+   "start": "2027-04-08",
+   "end": "2027-04-08",
+   "allday": true,
+   "category": "Chapter",
+   "location": "",
+   "description": "No mandatory events. Exec final supply run."
+  },
+  {
    "title": "TEXAS BASEBALL VS TENNESSEE (TIME TBA) (HOME)",
    "start": "2027-04-09",
    "end": "2027-04-09",
@@ -1063,6 +1351,33 @@
    "category": "Sports",
    "location": "UFCU Disch-Falk Field, Austin, Texas",
    "description": "Game time has not been announced. Shown as an all-day event until it is. Source: texaslonghorns.com schedule, checked Dec 8, 2026. Times are Central; the end time is a placeholder."
+  },
+  {
+   "title": "LOA SPRING RETREAT & INITIATION (FRI 1:00PM - SUN 12:00PM)",
+   "start": "2027-04-09T13:00-05:00",
+   "end": "2027-04-11T12:00-05:00",
+   "allday": false,
+   "category": "Chapter",
+   "location": "",
+   "description": "Off-campus retreat site. Carpools leave Friday 1:00 PM, back in Austin Sunday around noon."
+  },
+  {
+   "title": "LOA SPRING RETREAT DEPARTURE (1:00PM)",
+   "start": "2027-04-09T13:00-05:00",
+   "end": "2027-04-09T14:00-05:00",
+   "allday": false,
+   "category": "Chapter",
+   "location": "",
+   "description": "Carpools leave West Campus for the retreat site."
+  },
+  {
+   "title": "ABC KITE FEST AT ZILKER",
+   "start": "2027-04-10",
+   "end": "2027-04-10",
+   "allday": true,
+   "category": "Chapter",
+   "location": "",
+   "description": ""
   },
   {
    "title": "TEXAS BASEBALL VS TENNESSEE (TIME TBA) (HOME)",
@@ -1081,6 +1396,15 @@
    "category": "Sports",
    "location": "UFCU Disch-Falk Field, Austin, Texas",
    "description": "Game time has not been announced. Shown as an all-day event until it is. Source: texaslonghorns.com schedule, checked Dec 8, 2026. Times are Central; the end time is a placeholder."
+  },
+  {
+   "title": "INITIATION CEREMONY (8:00AM-12:00PM)",
+   "start": "2027-04-11T08:00-05:00",
+   "end": "2027-04-11T12:00-05:00",
+   "allday": false,
+   "category": "Chapter",
+   "location": "",
+   "description": "At the retreat, then return to Austin."
   },
   {
    "title": "TEXAS BASEBALL VS INCARNATE WORD (TIME TBA) (HOME)",
@@ -1106,6 +1430,15 @@
    "end": "2027-04-13T21:30-05:00",
    "allday": false,
    "category": "Chapter",
+   "location": "",
+   "description": ""
+  },
+  {
+   "title": "UT Q-DROP & PASS/FAIL DEADLINE (UNDERGRAD)",
+   "start": "2027-04-14",
+   "end": "2027-04-14",
+   "allday": true,
+   "category": "Campus",
    "location": "",
    "description": ""
   },
@@ -1137,6 +1470,15 @@
    "description": "Game time has not been announced. Shown as an all-day event until it is. Source: texaslonghorns.com schedule, checked Dec 8, 2026. Times are Central; the end time is a placeholder."
   },
   {
+   "title": "UCC SENIOR RETREAT",
+   "start": "2027-04-17",
+   "end": "2027-04-18",
+   "allday": true,
+   "category": "Chapter",
+   "location": "",
+   "description": ""
+  },
+  {
    "title": "TEXAS BASEBALL AT FLORIDA (TIME TBA) (AWAY)",
    "start": "2027-04-18",
    "end": "2027-04-18",
@@ -1164,6 +1506,15 @@
    "description": ""
   },
   {
+   "title": "FINAL CHAPTER MEETING: OFFICER ELECTIONS & SENIOR SEND-OFF (7:30PM-9:00PM)",
+   "start": "2027-04-20T19:30-05:00",
+   "end": "2027-04-20T21:00-05:00",
+   "allday": false,
+   "category": "Chapter",
+   "location": "",
+   "description": "Union on 24th / UCC. Fall 2027 exec elections and senior farewell."
+  },
+  {
    "title": "PLEDGE MEETING (8:30PM-9:30PM)",
    "start": "2027-04-20T20:30-05:00",
    "end": "2027-04-20T21:30-05:00",
@@ -1182,6 +1533,15 @@
    "description": ""
   },
   {
+   "title": "MOTOGP AT COTA",
+   "start": "2027-04-23",
+   "end": "2027-04-25",
+   "allday": true,
+   "category": "Chapter",
+   "location": "",
+   "description": ""
+  },
+  {
    "title": "TEXAS BASEBALL VS ARKANSAS (TIME TBA) (HOME)",
    "start": "2027-04-23",
    "end": "2027-04-23",
@@ -1189,6 +1549,15 @@
    "category": "Sports",
    "location": "UFCU Disch-Falk Field, Austin, Texas",
    "description": "Game time has not been announced. Shown as an all-day event until it is. Source: texaslonghorns.com schedule, checked Dec 8, 2026. Times are Central; the end time is a placeholder."
+  },
+  {
+   "title": "EEYORE'S BIRTHDAY AT PEASE PARK - DATE NOT CONFIRMED",
+   "start": "2027-04-24",
+   "end": "2027-04-24",
+   "allday": true,
+   "category": "Chapter",
+   "location": "",
+   "description": ""
   },
   {
    "title": "TEXAS BASEBALL VS ARKANSAS (TIME TBA) (HOME)",
